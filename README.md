@@ -92,7 +92,7 @@ https://fake-website-123456.com     DOWN       ERROR      N/A
 
 ## Output Screenshot
 
-![Website Health Checker Output](screenshots/website-health-check.png)
+![Website Health Checker Output](Screenshots/website-health-check.png)
 
 ## Exit Codes
 
