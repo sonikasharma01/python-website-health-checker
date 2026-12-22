@@ -28,7 +28,7 @@ python-website-health-checker/
 ├── sites.txt
 ├── requirements.txt
 ├── .gitignore
-├── screenshots/
+├── Screenshots/
 │   └── website-health-check.png
 └── README.md
 ```
@@ -73,22 +73,6 @@ python check.py
 ```
 
 The script will check every website and display its status, HTTP status code, and response time.
-
-## Sample Output
-
-```text
-Website Health Check Results
----------------------------------------------------------------------------
-Website                             Status     Code       Time (ms)
----------------------------------------------------------------------------
-https://www.google.com              UP         200        705.70
-https://www.microsoft.com           UP         200        545.52
-https://www.wikipedia.org           DOWN       403        660.74
-https://www.github.com              UP         200        919.26
-https://fake-website-123456.com     DOWN       ERROR      N/A
-```
-
-*Note: Response times and status codes may vary.*
 
 ## Output Screenshot
 
